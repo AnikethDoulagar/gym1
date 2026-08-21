@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout &mdash; Fitness Rewired</title>
+  <meta name="description" content="Secure checkout for Fitness Rewired programs. Choose your transformation path and begin your journey.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared/styles.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">Fitness<span> Rewired</span></a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="philosophy.html">Philosophy</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="transformations.html">Transformations</a></li>
+          <li><a href="founders.html">Founders</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="blog.html">Insights</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="checkout.html" class="btn">Join Now</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero pt-6 pb-7" aria-labelledby="checkout-hero-title">
+      <div class="container max-w-800 mx-auto text-center">
+        <p class="kicker reveal">Checkout</p>
+        <h1 id="checkout-hero-title" class="hero-title reveal max-w-none">Complete Your Enrollment</h1>
+        <p class="hero-sub reveal max-w-none">Secure payment. Instant access. Your transformation starts now.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="checkout-title">
+      <div class="container">
+        <div id="program-selector" class="reveal">
+          <h2 class="section-title text-center max-w-none mb-2">Select Your Program</h2>
+          <div class="grid-3 max-w-1000 mx-auto">
+            <article class="card" data-program="foundation">
+              <h3 class="card-term">Foundation</h3>
+              <p class="card-price">&#8377;5,000 <small>/ month</small></p>
+              <ul>
+                <li>Custom 4-day workout plan</li>
+                <li>Structured macro-based diet</li>
+                <li>Weekly check-in &amp; tracking</li>
+                <li>Exercise video library</li>
+                <li>Community access</li>
+                <li>Monthly adjustment</li>
+              </ul>
+              <button type="button" class="btn w-100" onclick="selectProgram('foundation')">Select Foundation</button>
+            </article>
+            <article class="card" data-program="performance">
+              <h3 class="card-term">Performance</h3>
+              <p class="card-price">&#8377;15,000 <small>/ 3 months</small></p>
+              <ul>
+                <li>Advanced 5-6 day split</li>
+                <li>Precision nutrition &amp; timing</li>
+                <li>Daily breathwork protocols</li>
+                <li>Bi-weekly coaching (6 calls)</li>
+                <li>Progress photos &amp; measurements</li>
+                <li>Priority community</li>
+              </ul>
+              <button type="button" class="btn w-100" onclick="selectProgram('performance')">Select Performance</button>
+            </article>
+            <article class="card card--featured" data-program="elite">
+              <span class="card-badge">All Access</span>
+              <h3 class="card-term">Elite</h3>
+              <p class="card-price">&#8377;50,000 <small>/ 6 months</small></p>
+              <ul>
+                <li>Elite periodized training</li>
+                <li>Fully personalized nutrition</li>
+                <li>Advanced breath &amp; mental</li>
+                <li>Weekly coaching (24 calls)</li>
+                <li>Body comp tracking (DEXA)</li>
+                <li>Unlimited support</li>
+              </ul>
+              <button type="button" class="btn w-100" onclick="selectProgram('elite')">Select Elite</button>
+            </article>
+          </div>
+        </div>
+
+        <div id="payment-form" class="reveal d-none max-w-600 mx-auto mt-3">
+          <h2 class="section-title text-center mb-2">Payment Details</h2>
+          <div id="selected-program-summary" class="bg-bg-raised border-accent p-15 mb-2 text-center">
+            <p id="summary-name" class="font-display fs-15 color-accent"></p>
+            <p id="summary-price" class="font-display fs-2 color-ink"></p>
+          </div>
+          <form id="checkout-form" class="flex flex-col gap-15">
+            <div class="form-group">
+              <label for="fullname">Full Name</label>
+              <input type="text" id="fullname" name="fullname" placeholder="Your full name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email (for access &amp; receipt)</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+            </div>
+            <fieldset class="form-group border-line p-15 rounded-none">
+              <legend class="font-display fs-1 color-accent mb-1 uppercase ls-08">Payment Method</legend>
+              <div class="flex flex-col gap-1">
+                <label class="form-check">
+                  <input type="radio" name="payment" value="upi" required>
+                  <span class="color-ink">UPI (Google Pay, PhonePe, Paytm)</span>
+                </label>
+                <label class="form-check">
+                  <input type="radio" name="payment" value="card">
+                  <span class="color-ink">Credit / Debit Card</span>
+                </label>
+                <label class="form-check">
+                  <input type="radio" name="payment" value="netbanking">
+                  <span class="color-ink">Net Banking</span>
+                </label>
+              </div>
+            </fieldset>
+            <div id="upi-details" class="d-none bg-bg-raised border-accent p-15">
+              <p class="font-display fs-12 color-accent mb-1">UPI Payment</p>
+              <p class="color-ink-muted mb-1">Send payment to: <strong class="color-ink">fitnessrewired@upi</strong></p>
+              <p class="color-ink-muted mb-1">Amount: <strong class="color-ink" id="upi-amount"></strong></p>
+              <p class="color-ink-muted fs-09">Include your name in the payment note. Access granted within 1 hour of verification.</p>
+            </div>
+            <div id="card-details" class="d-none">
+              <div class="form-group">
+                <label for="card-number">Card Number</label>
+                <input type="text" id="card-number" name="card-number" placeholder="1234 5678 9012 3456" maxlength="19">
+              </div>
+              <div class="grid-2 gap-1">
+                <div class="form-group">
+                  <label for="card-expiry">Expiry (MM/YY)</label>
+                  <input type="text" id="card-expiry" name="card-expiry" placeholder="MM/YY" maxlength="5">
+                </div>
+                <div class="form-group">
+                  <label for="card-cvv">CVV</label>
+                  <input type="password" id="card-cvv" name="card-cvv" placeholder="123" maxlength="4" autocomplete="current-password">
+                </div>
+              </div>
+            </div>
+            <button type="submit" class="btn w-100" id="submit-btn">Complete Payment</button>
+            <p class="text-center color-ink-muted fs-09">Secure checkout. Your data is encrypted. No storage of payment details.</p>
+          </form>
+          <button type="button" class="btn btn--secondary w-100 mt-1" onclick="showProgramSelector()">&larr; Change Program</button>
+        </div>
+
+        <div id="success-message" class="reveal d-none text-center max-w-500 mx-auto">
+          <p class="font-display fs-3 color-accent mb-1">&#10003;</p>
+          <h2 class="section-title">Payment Received</h2>
+          <p class="color-ink-muted my-15">Your enrollment is confirmed. Check your email and WhatsApp for access details and onboarding instructions.</p>
+          <p class="color-ink-muted fs-09">Access granted within 1 hour for UPI. Instant for card/net banking.</p>
+          <a href="index.html" class="btn mt-2">Go to Dashboard</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="brand">Fitness<span> Rewired</span></span>
+      <ul class="footer-links">
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="philosophy.html">Philosophy</a></li>
+        <li><a href="founders.html">Founders</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="shared/app.js"></script>
+  <script>
+    // Checkout page logic
+    const programs = window.FR_PROGRAMS || {
+      foundation: { name: 'Foundation Program', price: 5000, period: 'month' },
+      performance: { name: 'Performance Program', price: 15000, period: '3 months' },
+      elite: { name: 'Elite Transformation', price: 50000, period: '6 months' }
+    };
+
+    let selectedProgram = null;
+
+    // Auto-select from sessionStorage or URL
+    document.addEventListener('DOMContentLoaded', () => {
+      const saved = sessionStorage.getItem('fr_selected_program');
+      const urlParams = new URLSearchParams(window.location.search);
+      const urlProgram = urlParams.get('program');
+      const programId = urlProgram || saved;
+      
+      if (programId &amp;&amp; programs[programId]) {
+        selectProgram(programId);
+      }
+      
+      // Highlight selected card
+      document.querySelectorAll('[data-program]').forEach(card => {
+        card.addEventListener('click', () => selectProgram(card.dataset.program));
+      });
+    });
+
+    function selectProgram(programId) {
+      if (!programs[programId]) return;
+      selectedProgram = programId;
+      const program = programs[programId];
+      
+      document.querySelectorAll('[data-program]').forEach(card => {
+        card.classList.toggle('card--featured', card.dataset.program === programId);
+        card.style.borderColor = card.dataset.program === programId ? 'var(--accent)' : 'var(--line)';
+      });
+      
+      document.getElementById('program-selector').style.display = 'none';
+      document.getElementById('payment-form').style.display = 'block';
+      
+      document.getElementById('summary-name').textContent = program.name;
+      document.getElementById('summary-price').textContent = '&#8377;' + program.price.toLocaleString() + ' / ' + program.period;
+      document.getElementById('upi-amount').textContent = '&#8377;' + program.price.toLocaleString();
+      
+      sessionStorage.setItem('fr_selected_program', programId);
+    }
+
+    function showProgramSelector() {
+      document.getElementById('program-selector').style.display = 'block';
+      document.getElementById('payment-form').style.display = 'none';
+      selectedProgram = null;
+    }
+
+    // Payment method toggle
+    document.querySelectorAll('input[name="payment"]').forEach(radio => {
+      radio.addEventListener('change', (e) => {
+        document.getElementById('upi-details').style.display = e.target.value === 'upi' ? 'block' : 'none';
+        document.getElementById('card-details').style.display = e.target.value === 'card' ? 'block' : 'none';
+      });
+    });
+
+    // Form submit
+    document.getElementById('checkout-form')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const btn = document.getElementById('submit-btn');
+      btn.textContent = 'Processing...';
+      btn.disabled = true;
+      
+      setTimeout(() => {
+        document.getElementById('payment-form').style.display = 'none';
+        document.getElementById('success-message').style.display = 'block';
+        sessionStorage.removeItem('fr_selected_program');
+      }, 1500);
+    });
+  </script>
+</body>
+</html>

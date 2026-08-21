@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &mdash; Fitness Rewired</title>
+  <meta name="description" content="Contact Fitness Rewired. Questions about programs, membership, or coaching? Our team will help you get started.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared/styles.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">Fitness<span> Rewired</span></a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="philosophy.html">Philosophy</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="transformations.html">Transformations</a></li>
+          <li><a href="founders.html">Founders</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="blog.html">Insights</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="checkout.html" class="btn">Join Now</a></li>
+        </ul>
+      </nav>
+      <button class="burger" id="burger" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero pt-6 pb-7" aria-labelledby="contact-hero-title">
+      <div class="container max-w-800 mx-auto text-center">
+        <p class="kicker reveal">Contact</p>
+        <h1 id="contact-hero-title" class="hero-title reveal max-w-none">Let&apos;s Start Your Transformation</h1>
+        <p class="hero-sub reveal max-w-none">Questions about programs, membership, or coaching? Our team responds within 24 hours.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="contact-form-title">
+      <div class="container">
+        <div class="grid-2 items-start gap-4">
+          <div class="reveal">
+            <h2 id="contact-form-title" class="section-title max-w-none">Send a Message</h2>
+            <form class="mt-2 flex flex-col gap-15">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX">
+              </div>
+              <div class="form-group">
+                <label for="interest">Interest</label>
+                <select id="interest" name="interest" required>
+                  <option value="">Select one</option>
+                  <option value="foundation">Foundation Program (&#8377;5,000/mo)</option>
+                  <option value="performance">Performance Program (&#8377;15,000/3mo)</option>
+                  <option value="elite">Elite Transformation (&#8377;50,000/6mo)</option>
+                  <option value="membership">Membership Info</option>
+                  <option value="coaching">1-on-1 Coaching</option>
+                  <option value="corporate">Corporate Wellness</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Tell us about your goals, current fitness level, and what you&apos;re looking for..." required></textarea>
+              </div>
+              <button type="submit" class="btn w-100">Send Message</button>
+            </form>
+          </div>
+          <div class="reveal">
+            <h2 class="section-title max-w-none">Other Ways to Reach Us</h2>
+            <div class="mt-2 flex flex-col gap-2">
+              <div class="flex items-start gap-15 bg-bg-raised border-line p-15">
+                <div class="fs-2 color-accent">&#128241;</div>
+                <div>
+                  <p class="font-display fs-12 color-accent mb-05">WhatsApp (Fastest)</p>
+                  <p class="color-ink-muted">Click to chat directly with our team</p>
+                  <a href="https://wa.me/91XXXXXXXXXX" target="_blank" class="btn w-fit mt-1">Open WhatsApp</a>
+                </div>
+              </div>
+              <div class="flex items-start gap-15 bg-bg-raised border-line p-15">
+                <div class="fs-2 color-accent">&#9999;</div>
+                <div>
+                  <p class="font-display fs-12 color-accent mb-05">Email</p>
+                  <p class="color-ink-muted">hello@fitnessrewired.com</p>
+                  <p class="color-ink-muted fs-09">Responses within 24 hours</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-15 bg-bg-raised border-line p-15">
+                <div class="fs-2 color-accent">&#128222;</div>
+                <div>
+                  <p class="font-display fs-12 color-accent mb-05">Phone</p>
+                  <p class="color-ink-muted">+91 XXXX XXXXXX</p>
+                  <p class="color-ink-muted fs-09">Mon-Sat, 9AM-7PM IST</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-15 bg-bg-raised border-line p-15">
+                <div class="fs-2 color-accent">&#127969;</div>
+                <div>
+                  <p class="font-display fs-12 color-accent mb-05">Location</p>
+                  <p class="color-ink-muted">Online coaching worldwide</p>
+                  <p class="color-ink-muted">In-person: [Your City], India</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-bg-raised border-t-line border-b-line" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head reveal text-center">
+          <p class="kicker">Quick Answers</p>
+          <h2 id="faq-title" class="section-title">Frequently Asked</h2>
+        </div>
+        <div class="grid-2 max-w-900 mx-auto">
+          <details class="card reveal cursor-pointer">
+            <summary class="font-display fs-12 color-accent flex items-center justify-between list-none">
+              <span>How do I know which program is right for me?</span>
+              <span class="fs-15">+</span>
+            </summary>
+            <p class="mt-1 color-ink-muted lh-17">Start with Foundation. You can upgrade anytime. If you&apos;re unsure, book a free 15-min consultation via WhatsApp.</p>
+          </details>
+          <details class="card reveal cursor-pointer">
+            <summary class="font-display fs-12 color-accent flex items-center justify-between list-none">
+              <span>Is this online or in-person?</span>
+              <span class="fs-15">+</span>
+            </summary>
+            <p class="mt-1 color-ink-muted lh-17">Fully online with optional in-person sessions in [Your City]. The system works worldwide.</p>
+          </details>
+          <details class="card reveal cursor-pointer">
+            <summary class="font-display fs-12 color-accent flex items-center justify-between list-none">
+              <span>What equipment do I need?</span>
+              <span class="fs-15">+</span>
+            </summary>
+            <p class="mt-1 color-ink-muted lh-17">Foundation: bodyweight + dumbbells. Performance/Elite: gym access preferred. We adapt to what you have.</p>
+          </details>
+          <details class="card reveal cursor-pointer">
+            <summary class="font-display fs-12 color-accent flex items-center justify-between list-none">
+              <span>Can I pause or cancel?</span>
+              <span class="fs-15">+</span>
+            </summary>
+            <p class="mt-1 color-ink-muted lh-17">Yes. Monthly programs can be paused. 3/6-month programs have a 14-day refund window.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section closing" aria-labelledby="contact-cta-title">
+      <div class="container">
+        <h2 id="contact-cta-title" class="closing-title reveal">Still Have Questions?</h2>
+        <p class="reveal">The fastest way to get answers is a quick WhatsApp chat.</p>
+        <div class="reveal mt-25">
+          <a href="https://wa.me/91XXXXXXXXXX" target="_blank" class="btn">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="brand">Fitness<span> Rewired</span></span>
+      <ul class="footer-links">
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="philosophy.html">Philosophy</a></li>
+        <li><a href="founders.html">Founders</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="shared/app.js"></script>
+</body>
+</html>

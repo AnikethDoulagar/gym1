@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stop Starting Over &mdash; Fitness Rewired</title>
+  <meta name="description" content="Most people fail at fitness because they follow broken systems. Fitness Rewired gives you the structure your body and mind actually need.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared/styles.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">Fitness<span> Rewired</span></a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#what-you-get">What You Get</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#founders">Founders</a></li>
+        </ul>
+      </nav>
+      <a href="checkout.html" class="btn" onclick="event.preventDefault(); FR.goToCheckout('foundation');">Start Transformation</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero pt-8 pb-9 text-center" aria-labelledby="landing-hero-title">
+      <div class="container max-w-800">
+        <p class="kicker reveal">Stop Starting Over</p>
+        <h1 id="landing-hero-title" class="hero-title reveal max-w-none">Most People Fail at Fitness Because They Follow Broken Systems.</h1>
+        <p class="hero-sub reveal max-w-none mt-15">Fitness Rewired gives you the structure your body and mind actually need.</p>
+        <div class="hero-actions reveal justify-center mt-25">
+          <a href="checkout.html" class="btn" onclick="event.preventDefault(); FR.goToCheckout('foundation');">Start Your Transformation</a>
+          <a href="#what-you-get" class="btn btn--secondary">See How It Works</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="what-you-get" aria-labelledby="wyg-title">
+      <div class="container">
+        <div class="section-head reveal text-center">
+          <p class="kicker">What You Get</p>
+          <h2 id="wyg-title" class="section-title">The Complete System</h2>
+        </div>
+        <div class="grid-4">
+          <article class="card reveal">
+            <p class="font-display fs-25 color-accent mb-1">01</p>
+            <h3 class="font-display fs-13 mb-05">Structured Workout Plan</h3>
+            <p class="color-ink-muted lh-17">Periodized strength training. Progressive overload. Video-guided form. No guesswork.</p>
+          </article>
+          <article class="card reveal">
+            <p class="font-display fs-25 color-accent mb-1">02</p>
+            <h3 class="font-display fs-13 mb-05">Personalized Diet System</h3>
+            <p class="color-ink-muted lh-17">Macro targets. Meal templates. Grocery lists. Restaurant guides. Flexible, sustainable.</p>
+          </article>
+          <article class="card reveal">
+            <p class="font-display fs-25 color-accent mb-1">03</p>
+            <h3 class="font-display fs-13 mb-05">Breath &amp; Focus Techniques</h3>
+            <p class="color-ink-muted lh-17">Daily protocols. CO&amp;sup2; tolerance. HRV tracking. Stress regulation. Mental clarity.</p>
+          </article>
+          <article class="card reveal">
+            <p class="font-display fs-25 color-accent mb-1">04</p>
+            <h3 class="font-display fs-13 mb-05">Trainer Guidance</h3>
+            <p class="color-ink-muted lh-17">Weekly check-ins. Form reviews. Program adjustments. Accountability that works.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-bg-raised border-t-line border-b-line" id="programs" aria-labelledby="landing-programs-title">
+      <div class="container">
+        <div class="section-head reveal text-center">
+          <p class="kicker">Choose Your Path</p>
+          <h2 id="landing-programs-title" class="section-title">Three Levels. One System.</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card reveal">
+            <h3 class="card-term">Foundation</h3>
+            <p class="card-price">&#8377;5,000 <small>/ month</small></p>
+            <p class="color-ink-muted my-1">Build consistency. Master fundamentals.</p>
+            <ul>
+              <li>Custom workout plan</li>
+              <li>Structured diet system</li>
+              <li>Weekly tracking</li>
+              <li>Community access</li>
+            </ul>
+            <a href="checkout.html" class="btn" onclick="event.preventDefault(); FR.goToCheckout('foundation');">Start Foundation</a>
+          </article>
+          <article class="card reveal">
+            <h3 class="card-term">Performance</h3>
+            <p class="card-price">&#8377;15,000 <small>/ 3 months</small></p>
+            <p class="color-ink-muted my-1">Accelerate. Break plateaus.</p>
+            <ul>
+              <li>Advanced training</li>
+              <li>Precision nutrition</li>
+              <li>Breathwork protocols</li>
+              <li>Bi-weekly coaching</li>
+            </ul>
+            <a href="checkout.html" class="btn" onclick="event.preventDefault(); FR.goToCheckout('performance');">Start Performance</a>
+          </article>
+          <article class="card card--featured reveal">
+            <span class="card-badge">All Access</span>
+            <h3 class="card-term">Elite</h3>
+            <p class="card-price">&#8377;50,000 <small>/ 6 months</small></p>
+            <p class="color-ink-muted my-1">Total integration. Complete reset.</p>
+            <ul>
+              <li>Elite training</li>
+              <li>Personalized nutrition</li>
+              <li>Weekly coaching</li>
+              <li>Body comp tracking</li>
+            </ul>
+            <a href="checkout.html" class="btn" onclick="event.preventDefault(); FR.goToCheckout('elite');">Start Elite</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="founders" aria-labelledby="landing-founders-title">
+      <div class="container">
+        <div class="section-head reveal text-center">
+          <p class="kicker">Built by Experts</p>
+          <h2 id="landing-founders-title" class="section-title">Founders Who Live the System</h2>
+        </div>
+        <div class="grid-2">
+          <div class="reveal">
+            <div class="relative aspect-1 bg-stage border-line transform-skew overflow-hidden mb-15">
+              <div class="stage-plaque-inner">
+                <span class="font-display fs-1 color-accent uppercase ls-12">Archana</span>
+              </div>
+            </div>
+            <h3 class="font-display fs-15 mb-05">Archana</h3>
+            <p class="color-ink-muted fs-095 mb-1">Founder &amp; Head Trainer</p>
+            <p class="color-ink-muted fs-095 lh-17">Certified Les Mills BodyPump Trainer. Strength, HIIT, Circuit, Tabata, Dance Fitness specialist. Mental strength &amp; emotional balance advocate.</p>
+          </div>
+          <div class="reveal">
+            <div class="relative aspect-1 bg-stage border-line transform-skew overflow-hidden mb-15">
+              <div class="stage-plaque-inner">
+                <span class="font-display fs-1 color-accent uppercase ls-12">Minansha</span>
+              </div>
+            </div>
+            <h3 class="font-display fs-15 mb-05">Minansha Tanwar</h3>
+            <p class="color-ink-muted fs-095 mb-1">Co-Founder | Performance Specialist</p>
+            <p class="color-ink-muted fs-095 lh-17">IFBB Runner Up (2017). Iron Man Gold (2018). Amateur Olympia (2019). Competitive experience + scientific training methods.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-bg-raised border-t-line border-b-line" aria-labelledby="social-title">
+      <div class="container">
+        <div class="section-head reveal text-center">
+          <p class="kicker">Real Results</p>
+          <h2 id="social-title" class="section-title">94% Completion Rate. 8.2kg Average Change.</h2>
+        </div>
+        <div class="grid-3 max-w-900 mx-auto">
+          <div class="reveal text-center p-2">
+            <p class="font-display fs-35 color-accent">94%</p>
+            <p class="color-ink-muted">Completion Rate</p>
+          </div>
+          <div class="reveal text-center p-2">
+            <p class="font-display fs-35 color-accent">8.2kg</p>
+            <p class="color-ink-muted">Avg Weight Change</p>
+          </div>
+          <div class="reveal text-center p-2">
+            <p class="font-display fs-35 color-accent">9.4/10</p>
+            <p class="color-ink-muted">Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section closing" aria-labelledby="landing-cta-title">
+      <div class="container">
+        <h2 id="landing-cta-title" class="closing-title reveal">Ready to Stop Starting Over?</h2>
+        <p class="reveal">Tell us your goal. We'll match you with the right program.</p>
+        <div class="reveal mt-25 flex gap-1 justify-center flex-wrap">
+          <a href="https://wa.me/91XXXXXXXXXX?text=I%20want%20to%20join%20Fitness%20Rewired.%20Please%20guide%20me%20through%20the%20next%20steps." target="_blank" class="btn fs-11 px-25 py-1">Start on WhatsApp</a>
+          <a href="checkout.html" class="btn btn--secondary" onclick="event.preventDefault(); FR.goToCheckout('foundation');">View Programs</a>
+        </div>
+        <p class="reveal mt-15 color-ink-muted fs-09">No commitment. Just a conversation to find your path.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="brand">Fitness<span> Rewired</span></span>
+      <ul class="footer-links">
+        <li><a href="programs.html">Programs</a></li>
+        <li><a href="philosophy.html">Philosophy</a></li>
+        <li><a href="founders.html">Founders</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="shared/app.js"></script>
+</body>
+</html>
